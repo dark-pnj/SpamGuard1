@@ -1,4 +1,10 @@
 # SpamGuard1
+
+# Presentation du binome
+    Binome A : SIME NTENCHOU David Rostand ITT3-IR
+    Binome B : DJOUKOUO KENGNE Ange Rayanne ITT3-IR  
+
+# Elements de reponse a la question demandée
 5574 messages chargés
 label
 ham     0.866
