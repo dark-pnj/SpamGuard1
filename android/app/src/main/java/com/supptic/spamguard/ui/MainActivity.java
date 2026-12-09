@@ -54,7 +54,7 @@ public class MainActivity extends AppCompatActivity {
                 startActivity(new Intent(this, HistoriqueActivity.class));
                 return true;
             } else if (id == R.id.action_modele) {
-                startActivity(new Intent(this, ModeleActivity.clgiass));
+                startActivity(new Intent(this, ModeleActivity.class));
                 return true;
             }
             return false;
