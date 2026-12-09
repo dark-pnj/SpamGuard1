@@ -54,8 +54,7 @@
 
 ---
 
-## Captures d'écran (téléphone réel)
 
 | Serveur en ligne (pastille verte) | Serveur hors ligne — Mode avion (pastille rouge) |
 | :---: | :---: |
-| (captures/Pastille verte.png) | (captures/Pastille rouge.png) |
+| ![Serveur en ligne](captures/verte.png) | ![Serveur hors ligne](captures/rouge.png) |
