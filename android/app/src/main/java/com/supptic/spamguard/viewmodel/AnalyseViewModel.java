@@ -5,6 +5,7 @@ import androidx.lifecycle.ViewModel;
 import com.supptic.spamguard.data.AnalyseRepository;
 import com.supptic.spamguard.data.Resultat;
 import com.supptic.spamguard.model.Analyse;
+import com.supptic.spamguard.model.EtatServeur;
 import com.supptic.spamguard.model.InfosModele;
 import com.supptic.spamguard.model.ReponseAnalyse;
 import java.util.List;
@@ -28,4 +29,15 @@ public LiveData<Resultat<ReponseAnalyse>> getAnalyse() { return analyse; }
         infos.setValue(Resultat.chargement());
         repository.infosModele(infos::setValue);
     }
+    private final MutableLiveData<Resultat<EtatServeur>> etatServeur = new MutableLiveData<>();
+
+    public LiveData<Resultat<EtatServeur>> getEtatServeur() {
+        return etatServeur;
+    }
+
+    public void verifierServeur() {
+        etatServeur.setValue(Resultat.chargement());
+        repository.verifierServeur(etatServeur::setValue);
+    }
+
 }
