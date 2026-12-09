@@ -58,4 +58,4 @@
 
 | Serveur en ligne (pastille verte) | Serveur hors ligne — Mode avion (pastille rouge) |
 | :---: | :---: |
-| ![Pastille verte](captures/Pastille verte.png) | ![Pastille rouge](captures/Pastille rouge.png) |
+| (captures/Pastille verte.png) | (captures/Pastille rouge.png) |
